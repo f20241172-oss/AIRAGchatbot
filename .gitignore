@@ -1,0 +1,31 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache/build output
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local generated vector index
+vector_store/
+
+# Local/editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Accidental empty files created by malformed shell commands
+=*
